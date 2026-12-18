@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ohtaras.github.io/are-we-the-last-humans/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ohtaras.github.io/are-we-the-last-humans/cover-en.jpg</image:loc>
+      <image:title>Are We the Last Humans? by Spiros Ohtaras</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ohtaras.github.io/are-we-the-last-humans/cover-el.jpg</image:loc>
+      <image:title>Η Τελευταία Ανθρώπινη Γενιά; — Σπύρος Οχταράς</image:title>
+    </image:image>
+  </url>
+</urlset>

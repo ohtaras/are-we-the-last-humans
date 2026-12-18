@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohtaras.github.io/are-we-the-last-humans/sitemap.xml
