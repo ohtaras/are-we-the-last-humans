@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ohtaras.github.io/are-we-the-last-humans/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
     </image:image>
     <image:image>
       <image:loc>https://ohtaras.github.io/are-we-the-last-humans/cover-el.jpg</image:loc>
-      <image:title>Η Τελευταία Ανθρώπινη Γενιά; — Σπύρος Οχταράς</image:title>
+      <image:title>Η Τελευταία Ανθρώπινη Γενιά; — Σπύρος Οχτάρας</image:title>
     </image:image>
   </url>
 </urlset>
