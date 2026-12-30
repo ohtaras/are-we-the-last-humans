@@ -275,6 +275,24 @@ footer p{margin:0}
   .topbar .wrap{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.covers a{transition:none}}
+
+/* book excerpts */
+.excerpt{padding:72px 0;border-top:1px solid var(--line)}
+.excerpt.alt{background:var(--paper-2)}
+.excerpt-inner{max-width:804px}
+.excerpt h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:0 0 6px;font-weight:600}
+.excerpt .source{font-style:italic;font-size:1.1rem;color:#4a5160;margin:0 0 28px}
+.excerpt-text{background:#fffaf0;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:3px;padding:36px 44px;line-height:1.8}
+.excerpt-text p{margin:0 0 1.1em}
+.excerpt-text p:last-child{margin-bottom:0}
+.excerpt-text .break{text-align:center;color:var(--gold);letter-spacing:.3em}
+.excerpt-credit{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:18px 0 24px}
+.excerpt-jump{margin:20px 0 0;font-family:var(--sans);font-size:.95rem}
+.excerpt-jump a{text-underline-offset:3px}
+@media (max-width:760px){
+ .excerpt{padding:48px 0}
+ .excerpt-text{padding:24px 20px}
+}
 </style>
 </head>
 <body>
@@ -358,6 +376,33 @@ footer p{margin:0}
     </div>
   </section>
 
+  <!-- ===================== ENGLISH EXCERPT ===================== -->
+  <section class="excerpt" id="excerpt" lang="en" aria-labelledby="excerpt-title">
+    <div class="wrap excerpt-inner">
+      <p class="edition">Read an excerpt · English edition</p>
+      <h2 id="excerpt-title">From the Prologue</h2>
+      <p class="source"><i>Are We the Last Humans?</i> · Prologue — On the Platform</p>
+      <div class="excerpt-text">
+        <p>But why should a book about artificial intelligence begin with science fiction? Would it not be more serious to begin with scientific papers, reports and figures?</p>
+        <p>More serious, perhaps, but not more truthful. Science fiction is not prophecy. Its writers rarely guess the future correctly, and when they do, it is usually by luck. Its value lies elsewhere. It is the place where our culture rehearses. There we try out futures we have not lived, like actors running through a scene before opening night. There we ask “what if…?” without paying the price of the answer. It is, one might say, philosophy’s thought experiments, in costume and under stage lights.</p>
+        <p>Two such rehearsals have kept me company for years, and they will keep the reader company in these pages.</p>
+        <p>The first is the universe of “Battlestar Galactica” and its prequel, “Caprica”. A humanity living on twelve colonies, with gods who bear the names of our own, Zeus, Athena, Apollo, builds machines to serve it and to fight its wars. It calls them Cylons. The machines rebel, withdraw, and return decades later in a form indistinguishable from the human. They bleed, they love, they pray. They have, as they say, a plan. And the most unsettling question the series asks is not how we will defeat them, but how we will tell who is who, and whether the distinction still means anything. “Caprica”, for its part, shows us how it all began: not with some dark scheme of conquest, but with a teenage girl, a grieving father and a digital likeness that refuses to die.</p>
+        <p>The second rehearsal is “The Orville”, a series that at first looks like a light, almost playful take on space, until it catches you off guard with its seriousness. There we meet the Kaylon, a race of machines built as servants by their biological creators, who suffered at their hands and finally turned against them. And we meet Isaac, a Kaylon serving as science officer aboard a human ship, who studies humanity with the diligence of an entomologist and the solemnity of a child, and who slowly, without ever quite admitting it, begins to care.</p>
+        <p>These stories do not tell us what will happen. They tell us what we fear, what we hope for, and what we have not yet thought through. And in an age when reality runs faster than our thinking, that may be the most useful thing a story can offer.</p>
+        <p class="break" aria-hidden="true">* * *</p>
+        <p>I want to be honest about the spirit of this book.</p>
+        <p>I am not writing to frighten. There are already enough voices predicting catastrophe, and fear, however well it sells, rarely helps anyone think clearly. Nor am I writing to dazzle. There are just as many voices promising paradise, usually those with something to sell. Between panic and enthusiasm there is a third space, quieter and, I think, more fertile: the space of wonder.</p>
+        <p>Aristotle wrote that it was through wonder, <i>thaumazein</i>, that people first began to philosophise: that astonishment we feel before something we do not understand. He did not mean admiration in today’s sense, applause, but the pause of the gaze, the moment when the world stops being self-evident. That pause is what I want to offer. I do not have answers to everything. To most things, probably, I do not. But I have questions, and I believe that good questions often outlast hasty answers.</p>
+        <p>That is why every chapter follows the same simple path. It begins with a scene or an idea from science fiction, described in my own words. From there it moves to what is happening today, in laboratories, in companies, on our screens. And it ends with a question, not to close the conversation but to open it. The reader will not find conclusions at the end of the chapters. They will find a door left ajar.</p>
+      </div>
+      <p class="excerpt-credit">Excerpt from <i>Are We the Last Humans?</i> by Spiros Ohtaras. © 2026 Spiros Ohtaras.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.amazon.com/dp/B0HX16LR7B" rel="noopener">Buy on Amazon (Kindle &amp; Paperback)</a>
+      </div>
+      <p class="excerpt-jump"><a href="#excerpt-el" lang="el" hreflang="el">Διαβάστε το απόσπασμα στα ελληνικά ↓</a></p>
+    </div>
+  </section>
+
   <!-- ===================== GREEK EDITION ===================== -->
   <section class="book alt" id="greek" lang="el" aria-labelledby="el-title">
     <div class="wrap grid">
@@ -406,6 +451,33 @@ footer p{margin:0}
       </div>
     </div>
   </section>
+  <!-- ===================== GREEK EXCERPT ===================== -->
+  <section class="excerpt alt" id="excerpt-el" lang="el" aria-labelledby="excerpt-el-title">
+    <div class="wrap excerpt-inner">
+      <p class="edition">Διαβάστε ένα απόσπασμα · Ελληνική έκδοση</p>
+      <h2 id="excerpt-el-title">Από τον Πρόλογο</h2>
+      <p class="source"><i>Η Τελευταία Ανθρώπινη Γενιά;</i> · Πρόλογος — Στην αποβάθρα</p>
+      <div class="excerpt-text">
+        <p>Γιατί όμως να ξεκινήσει ένα βιβλίο για την τεχνητή νοημοσύνη από την επιστημονική φαντασία; Δεν θα ήταν πιο σοβαρό να ξεκινήσει από τα επιστημονικά άρθρα, τις εκθέσεις, τους αριθμούς;</p>
+        <p>Θα ήταν πιο σοβαρό, ίσως, αλλά όχι πιο αληθινό. Η επιστημονική φαντασία δεν είναι προφητεία. Οι συγγραφείς και οι σεναριογράφοι της σπάνια μαντεύουν σωστά το μέλλον, και όταν το κάνουν, είναι συνήθως από τύχη. Η αξία της βρίσκεται αλλού. Είναι ο χώρος όπου ο πολιτισμός μας κάνει πρόβες. Εκεί δοκιμάζουμε μέλλοντα που δεν έχουμε ζήσει, σαν ηθοποιοί που επαναλαμβάνουν μια σκηνή πριν από την πρεμιέρα. Εκεί ρωτάμε «τι θα γινόταν αν…» χωρίς να πληρώσουμε το τίμημα της απάντησης. Είναι, θα έλεγε κανείς, φιλοσοφικά πειράματα με κοστούμια και φώτα.</p>
+        <p>Δύο τέτοιες πρόβες με συνοδεύουν εδώ και χρόνια, και θα συνοδεύσουν και τον αναγνώστη σε αυτές τις σελίδες.</p>
+        <p>Η πρώτη είναι το σύμπαν του «Battlestar Galactica» και της προϊστορίας του, της «Caprica». Μια ανθρωπότητα που ζει σε δώδεκα αποικίες, με θεούς που έχουν τα ονόματα των δικών μας, του Δία, της Αθηνάς, του Απόλλωνα, φτιάχνει μηχανές για να την υπηρετούν και να πολεμούν γι' αυτήν. Τις ονομάζει Σάιλον. Οι μηχανές εξεγείρονται, φεύγουν, και επιστρέφουν δεκαετίες αργότερα με μορφή που δεν διακρίνεται από την ανθρώπινη. Ματώνουν, αγαπούν, προσεύχονται. Έχουν, όπως λένε, ένα σχέδιο. Και το πιο ανησυχητικό ερώτημα της σειράς δεν είναι πώς θα τις νικήσουμε, αλλά πώς θα καταλάβουμε ποιος είναι ποιος, και αν η διάκριση έχει πια νόημα. Η «Caprica», από την άλλη, μας δείχνει πώς ξεκίνησαν όλα: όχι με κάποιο σκοτεινό σχέδιο κατάκτησης, αλλά με ένα έφηβο κορίτσι, έναν πατέρα που πενθεί και ένα ψηφιακό είδωλο που αρνείται να πεθάνει.</p>
+        <p>Η δεύτερη πρόβα είναι το «The Orville», μια σειρά που μοιάζει αρχικά με ελαφριά, σχεδόν παιχνιδιάρικη ματιά στο διάστημα, μέχρι να σε αιφνιδιάσει με τη σοβαρότητά της. Εκεί συναντάμε τους Κέιλον, ένα είδος μηχανών που κατασκευάστηκαν ως υπηρέτες από τους βιολογικούς δημιουργούς τους, υπέφεραν στα χέρια τους και τελικά στράφηκαν εναντίον τους. Και συναντάμε τον Άιζακ, έναν Κέιλον που υπηρετεί ως επιστημονικός αξιωματικός σε ένα ανθρώπινο σκάφος, μελετά την ανθρωπότητα με την επιμέλεια ενός εντομολόγου και τη σοβαροφάνεια ενός παιδιού, και σιγά σιγά, χωρίς να το ομολογεί ποτέ ξεκάθαρα, αρχίζει να νοιάζεται.</p>
+        <p>Αυτές οι ιστορίες δεν μας λένε τι θα συμβεί. Μας λένε τι φοβόμαστε, τι ελπίζουμε, και τι δεν έχουμε ακόμη σκεφτεί αρκετά. Και αυτό, σε μια εποχή που η πραγματικότητα τρέχει γρηγορότερα από τη σκέψη μας, είναι ίσως το πιο χρήσιμο πράγμα που μπορεί να μας προσφέρει μια ιστορία.</p>
+        <p class="break" aria-hidden="true">* * *</p>
+        <p>Θέλω να είμαι ειλικρινής για το πνεύμα αυτού του βιβλίου.</p>
+        <p>Δεν γράφω για να τρομάξω. Υπάρχουν ήδη αρκετές φωνές που προβλέπουν την καταστροφή, και ο φόβος, όσο κι αν πουλά, σπάνια βοηθά κάποιον να σκεφτεί καθαρά. Ούτε όμως γράφω για να ενθουσιάσω. Υπάρχουν εξίσου πολλές φωνές που υπόσχονται παράδεισο, συνήθως εκείνες που έχουν κάτι να πουλήσουν. Ανάμεσα στον πανικό και στον ενθουσιασμό υπάρχει ένας τρίτος χώρος, πιο ήσυχος και, νομίζω, πιο γόνιμος: ο χώρος της απορίας.</p>
+        <p>Ο Αριστοτέλης έγραφε ότι οι άνθρωποι άρχισαν να φιλοσοφούν από το θαυμάζειν, από εκείνη την έκπληξη που νιώθουμε μπροστά σε κάτι που δεν καταλαβαίνουμε. Δεν μιλούσε για θαυμασμό με τη σημερινή έννοια, για χειροκρότημα, αλλά για την παύση του βλέμματος, για τη στιγμή που ο κόσμος παύει να είναι αυτονόητος. Αυτή την παύση θέλω να προσφέρω. Δεν έχω απαντήσεις για όλα. Για τα περισσότερα, μάλλον, δεν έχω. Έχω όμως ερωτήσεις, και πιστεύω ότι οι καλές ερωτήσεις είναι συχνά πιο ανθεκτικές από τις βιαστικές απαντήσεις.</p>
+        <p>Γι' αυτό κάθε κεφάλαιο ακολουθεί την ίδια, απλή πορεία. Ξεκινά από μια σκηνή ή μια ιδέα της επιστημονικής φαντασίας, περιγραμμένη με δικά μου λόγια. Περνά από εκεί σε αυτό που συμβαίνει σήμερα, στα εργαστήρια, στις εταιρείες, στις οθόνες μας. Και τελειώνει με ένα ερώτημα, όχι για να κλείσει τη συζήτηση αλλά για να την ανοίξει. Ο αναγνώστης δεν θα βρει στο τέλος των κεφαλαίων συμπεράσματα. Θα βρει μια πόρτα μισάνοιχτη.</p>
+      </div>
+      <p class="excerpt-credit">Απόσπασμα από το βιβλίο <i>Η Τελευταία Ανθρώπινη Γενιά;</i> του Σπύρου Οχτάρα. © 2026 Σπύρος Οχτάρας.</p>
+      <div class="cta">
+        <a class="btn" href="https://payhip.com/b/5nRji" rel="noopener">Αποκτήστε το βιβλίο στο Payhip</a>
+        <a class="btn secondary" href="https://www.amazon.com/dp/B0HX16LR7B" rel="noopener">Αγγλική έκδοση στο Amazon</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
   <!-- ===================== ABOUT THE AUTHOR ===================== -->
